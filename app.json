@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "tales-trail",
+    "slug": "snack-a8a472ef-3b9b-43fd-92fb-94cb8b055430",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+          "motionPermission": true
+        }
+      ]
+    ]
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-image-picker": "~15.0.7",
+    "expo-media-library": "~16.0.4",
+    "expo-location": "~17.0.1",
+    "expo-sensors": "~13.0.10",
+    "@expo/vector-icons": "^14.0.3",
+    "@react-native-async-storage/async-storage": "1.24.0",
+    "date-fns": "^3.6.0",
+    "react": "18.2.0",
+    "react-native": "0.74.5"
+  }
+}
